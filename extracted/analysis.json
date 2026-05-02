@@ -1,0 +1,464 @@
+{
+  "stage": {
+    "width": 550,
+    "height": 400,
+    "fps": 12,
+    "frames": 4083
+  },
+  "sounds": [
+    {
+      "id": 2,
+      "codec": "adpcm",
+      "rate": 5512,
+      "stereo": false,
+      "samples": 23401,
+      "file": "sound_2.raw",
+      "size": 14639
+    },
+    {
+      "id": 22,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 83639,
+      "file": "sound_22.mp3",
+      "size": 15600
+    },
+    {
+      "id": 40,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 76242,
+      "file": "sound_40.mp3",
+      "size": 14248
+    },
+    {
+      "id": 41,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 41545,
+      "file": "sound_41.mp3",
+      "size": 8008
+    },
+    {
+      "id": 104,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 24018,
+      "file": "sound_104.mp3",
+      "size": 4784
+    },
+    {
+      "id": 197,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 20765,
+      "file": "sound_197.mp3",
+      "size": 4264
+    },
+    {
+      "id": 220,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 76448,
+      "file": "sound_220.mp3",
+      "size": 14248
+    },
+    {
+      "id": 228,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 19302,
+      "file": "sound_228.mp3",
+      "size": 3952
+    },
+    {
+      "id": 230,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 90907,
+      "file": "sound_230.mp3",
+      "size": 16848
+    },
+    {
+      "id": 240,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 40810,
+      "file": "sound_240.mp3",
+      "size": 7696
+    },
+    {
+      "id": 241,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 42816,
+      "file": "sound_241.mp3",
+      "size": 8216
+    },
+    {
+      "id": 242,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 37097,
+      "file": "sound_242.mp3",
+      "size": 7176
+    },
+    {
+      "id": 245,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 40984,
+      "file": "sound_245.mp3",
+      "size": 7904
+    },
+    {
+      "id": 249,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 26181,
+      "file": "sound_249.mp3",
+      "size": 5200
+    },
+    {
+      "id": 250,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 42323,
+      "file": "sound_250.mp3",
+      "size": 8112
+    },
+    {
+      "id": 261,
+      "codec": "adpcm",
+      "rate": 5512,
+      "stereo": false,
+      "samples": 134339,
+      "file": "sound_261.raw",
+      "size": 84033
+    },
+    {
+      "id": 285,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 100736,
+      "file": "sound_285.mp3",
+      "size": 18512
+    },
+    {
+      "id": 305,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 27001,
+      "file": "sound_305.mp3",
+      "size": 5200
+    },
+    {
+      "id": 306,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 66432,
+      "file": "sound_306.mp3",
+      "size": 12480
+    },
+    {
+      "id": 307,
+      "codec": "mp3",
+      "rate": 11025,
+      "stereo": false,
+      "samples": 32763,
+      "file": "sound_307.mp3",
+      "size": 6240
+    }
+  ],
+  "sprites": [
+    {
+      "id": 5,
+      "frames": 8
+    },
+    {
+      "id": 8,
+      "frames": 20
+    },
+    {
+      "id": 18,
+      "frames": 4
+    },
+    {
+      "id": 19,
+      "frames": 4
+    },
+    {
+      "id": 30,
+      "frames": 4
+    },
+    {
+      "id": 33,
+      "frames": 7
+    },
+    {
+      "id": 35,
+      "frames": 4
+    },
+    {
+      "id": 39,
+      "frames": 5
+    },
+    {
+      "id": 47,
+      "frames": 1
+    },
+    {
+      "id": 50,
+      "frames": 3
+    },
+    {
+      "id": 59,
+      "frames": 5
+    },
+    {
+      "id": 69,
+      "frames": 10
+    },
+    {
+      "id": 70,
+      "frames": 38
+    },
+    {
+      "id": 71,
+      "frames": 1
+    },
+    {
+      "id": 75,
+      "frames": 10
+    },
+    {
+      "id": 92,
+      "frames": 40
+    },
+    {
+      "id": 95,
+      "frames": 80
+    },
+    {
+      "id": 98,
+      "frames": 20
+    },
+    {
+      "id": 121,
+      "frames": 12
+    },
+    {
+      "id": 132,
+      "frames": 10
+    },
+    {
+      "id": 133,
+      "frames": 1
+    },
+    {
+      "id": 144,
+      "frames": 13
+    },
+    {
+      "id": 151,
+      "frames": 18
+    },
+    {
+      "id": 157,
+      "frames": 9
+    },
+    {
+      "id": 161,
+      "frames": 10
+    },
+    {
+      "id": 162,
+      "frames": 9
+    },
+    {
+      "id": 168,
+      "frames": 40
+    },
+    {
+      "id": 170,
+      "frames": 13
+    },
+    {
+      "id": 193,
+      "frames": 12
+    },
+    {
+      "id": 198,
+      "frames": 4
+    },
+    {
+      "id": 199,
+      "frames": 4
+    },
+    {
+      "id": 200,
+      "frames": 4
+    },
+    {
+      "id": 201,
+      "frames": 2
+    },
+    {
+      "id": 202,
+      "frames": 2
+    },
+    {
+      "id": 203,
+      "frames": 2
+    },
+    {
+      "id": 211,
+      "frames": 15
+    },
+    {
+      "id": 213,
+      "frames": 2
+    },
+    {
+      "id": 214,
+      "frames": 2
+    },
+    {
+      "id": 217,
+      "frames": 2
+    },
+    {
+      "id": 218,
+      "frames": 2
+    },
+    {
+      "id": 224,
+      "frames": 5
+    },
+    {
+      "id": 226,
+      "frames": 10
+    },
+    {
+      "id": 227,
+      "frames": 5
+    },
+    {
+      "id": 236,
+      "frames": 2
+    },
+    {
+      "id": 237,
+      "frames": 2
+    },
+    {
+      "id": 248,
+      "frames": 12
+    },
+    {
+      "id": 251,
+      "frames": 153
+    },
+    {
+      "id": 256,
+      "frames": 40
+    },
+    {
+      "id": 260,
+      "frames": 21
+    },
+    {
+      "id": 289,
+      "frames": 8
+    },
+    {
+      "id": 292,
+      "frames": 20
+    },
+    {
+      "id": 293,
+      "frames": 4
+    },
+    {
+      "id": 295,
+      "frames": 3
+    },
+    {
+      "id": 298,
+      "frames": 1
+    },
+    {
+      "id": 303,
+      "frames": 31
+    },
+    {
+      "id": 310,
+      "frames": 5
+    },
+    {
+      "id": 312,
+      "frames": 5
+    },
+    {
+      "id": 315,
+      "frames": 5
+    }
+  ],
+  "action_count": 1043,
+  "game_strings": [
+    "/:xDisplay",
+    "/:yDisplay",
+    "/Chicken",
+    "/bosshealth",
+    "/chicken",
+    "/egg",
+    "/egg2",
+    "/egg3",
+    "/health",
+    "Chicken",
+    "FSCommand:showmenu",
+    "KeY8|5",
+    "THE CHICKENATOR TOP 50 WARRIORS",
+    "Times New Roman",
+    "XDisplay",
+    "_level0:count",
+    "_level0:count2",
+    "_level0:dead",
+    "_level0:score",
+    "_level0:xDisplay",
+    "_level0:yDisplay",
+    "bosshealth",
+    "chicken",
+    "dead",
+    "eGGB",
+    "egg2",
+    "egg3",
+    "game_author",
+    "game_title",
+    "health",
+    "http://homepages.go.com/~djbones98/body.htm",
+    "http://www.mbhs.edu/~cchoy/cgi-bin/score_keeper.cgi",
+    "http://www.mbhs.edu/~cchoy/cgi-bin/score_keeper.cgi?game%5Ftitle=THE+CHICKENATOR+TOP+50+WARRIORS&game%5Fauthor=www%2Ebeastywhoopass%2Ecom&score%5Fkeeper=http%3A%2F%2Fwww%2Embhs%2Eedu%2F%7Ecchoy%2Fcgi%2Dbin%2Fscore%5Fkeeper%2Ecgi&return%5Fto%5Fflash=FALSE",
+    "my_score",
+    "score",
+    "score_keeper",
+    "yDisplay"
+  ]
+}

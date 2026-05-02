@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><title>Original Chickenator - Ruffle</title>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+<style>body{background:#000;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+#container{width:550px;height:400px}</style>
+</head><body>
+<div id="container"></div>
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+    let ruffle = window.RufflePlayer.newest();
+    let player = ruffle.createPlayer();
+    document.getElementById("container").appendChild(player);
+    player.load("chicken_ator_main.swf");
+});
+</script>
+</body></html>

@@ -1,0 +1,10219 @@
+
+--- Frame 0, Action #1 ---
+  StopSounds
+
+--- Frame 2, Action #2 ---
+  Push "0"
+  Push "1"
+  Push "/chicken"
+  StartDrag
+
+--- Frame 3, Action #3 ---
+  Push "0"
+  Push "1"
+  Push "/chicken"
+  StartDrag
+  WaitForFrame (data: be0d02)
+  GotoFrame 9
+  Play
+  GotoFrame 2
+  Play
+
+--- Frame 9, Action #4 ---
+  Push "0"
+  Push "1"
+  Push "/chicken"
+  StartDrag
+
+--- Frame 9, Action #5 ---
+  StopSounds
+  GotoFrame 30
+  Play
+
+--- Frame 30, Action #6 ---
+  GetURL "FSCommand:fullscreen" target="true"
+  GetURL "FSCommand:showmenu" target="false"
+  Push ""
+  Push 16.0
+  Push "1"
+  SetProperty
+
+--- Frame 691, Action #7 ---
+  Push "game_title"
+  Push "THE CHICKENATOR TOP 50 WARRIORS"
+  SetVariable
+  Push "my_score"
+  Push "0"
+  SetVariable
+  Push "game_author"
+  Push "www.beastywhoopass.com"
+  SetVariable
+  Push "score_keeper"
+  Push "http://www.mbhs.edu/~cchoy/cgi-bin/score_keeper.cgi"
+  SetVariable
+  Stop
+
+--- Frame 1079, Action #8 ---
+  GotoFrame 2050
+  Play
+
+--- Frame 1080, Action #9 ---
+  Push ""
+  Push 16.0
+  Push "1"
+  SetProperty
+
+--- Frame 1117, Action #10 ---
+  Stop
+
+--- Frame 1118, Action #11 ---
+  Stop
+
+--- Frame 1148, Action #12 ---
+  Push "_level0:count"
+  Push "0"
+  SetVariable
+  Push "_level0:count2"
+  Push "0"
+  SetVariable
+  Push "_level0:score"
+  Push "0"
+  SetVariable
+  Push "_level0:dead"
+  Push "0"
+  SetVariable
+  SetTarget "/health"
+  GotoFrame 0
+
+--- Frame 1148, Action #13 ---
+  Push "0"
+  Push "1"
+  Push "Chicken"
+  StartDrag
+  Push ""
+  Push 16.0
+  Push "0"
+  SetProperty
+
+--- Frame 1149, Action #14 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1150, Action #15 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1151, Action #16 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1152, Action #17 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1153, Action #18 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1154, Action #19 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1155, Action #20 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1156, Action #21 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1157, Action #22 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1158, Action #23 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1159, Action #24 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1160, Action #25 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1161, Action #26 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1162, Action #27 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1163, Action #28 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1164, Action #29 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1165, Action #30 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1166, Action #31 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1167, Action #32 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1168, Action #33 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1169, Action #34 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1170, Action #35 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1171, Action #36 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1172, Action #37 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1173, Action #38 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1174, Action #39 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1175, Action #40 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1176, Action #41 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1177, Action #42 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1178, Action #43 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1179, Action #44 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1180, Action #45 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1181, Action #46 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1182, Action #47 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1183, Action #48 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1184, Action #49 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1185, Action #50 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1186, Action #51 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1187, Action #52 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1188, Action #53 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1189, Action #54 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1190, Action #55 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1191, Action #56 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1192, Action #57 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1193, Action #58 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1194, Action #59 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1195, Action #60 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1196, Action #61 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1197, Action #62 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1198, Action #63 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1198, Action #64 ---
+  SetTarget "/badguy2"
+  GotoFrame 0
+
+--- Frame 1199, Action #65 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1200, Action #66 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1201, Action #67 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1202, Action #68 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1203, Action #69 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1204, Action #70 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1205, Action #71 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1206, Action #72 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1206, Action #73 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1207, Action #74 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1208, Action #75 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1209, Action #76 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1210, Action #77 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1211, Action #78 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1212, Action #79 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1213, Action #80 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1214, Action #81 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1215, Action #82 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1216, Action #83 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1217, Action #84 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1218, Action #85 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1219, Action #86 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1220, Action #87 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1221, Action #88 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1222, Action #89 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1223, Action #90 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1224, Action #91 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1225, Action #92 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1226, Action #93 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1227, Action #94 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1228, Action #95 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1229, Action #96 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1230, Action #97 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1231, Action #98 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1232, Action #99 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1233, Action #100 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1234, Action #101 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1235, Action #102 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1236, Action #103 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1237, Action #104 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1238, Action #105 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1239, Action #106 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1240, Action #107 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1241, Action #108 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1242, Action #109 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1243, Action #110 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1244, Action #111 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1245, Action #112 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1246, Action #113 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1247, Action #114 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1248, Action #115 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1249, Action #116 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1250, Action #117 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1251, Action #118 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1252, Action #119 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1253, Action #120 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1254, Action #121 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1254, Action #122 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1254, Action #123 ---
+  SetTarget "/badguy2"
+  GotoFrame 0
+
+--- Frame 1255, Action #124 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1256, Action #125 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1257, Action #126 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1258, Action #127 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1259, Action #128 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1260, Action #129 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1261, Action #130 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1262, Action #131 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1263, Action #132 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1264, Action #133 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1265, Action #134 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1266, Action #135 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1267, Action #136 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1268, Action #137 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1269, Action #138 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1270, Action #139 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1271, Action #140 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1272, Action #141 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1273, Action #142 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1274, Action #143 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1275, Action #144 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1276, Action #145 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1277, Action #146 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1278, Action #147 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1279, Action #148 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1280, Action #149 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1281, Action #150 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1282, Action #151 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1283, Action #152 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1284, Action #153 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1285, Action #154 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1286, Action #155 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1287, Action #156 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1288, Action #157 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1289, Action #158 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1290, Action #159 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1291, Action #160 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1292, Action #161 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1293, Action #162 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1294, Action #163 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1295, Action #164 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1296, Action #165 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1297, Action #166 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1298, Action #167 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1298, Action #168 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1298, Action #169 ---
+  SetTarget "/badguy2"
+  GotoFrame 0
+
+--- Frame 1299, Action #170 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1300, Action #171 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1301, Action #172 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1302, Action #173 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1303, Action #174 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1304, Action #175 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1305, Action #176 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1306, Action #177 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1307, Action #178 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1308, Action #179 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1309, Action #180 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1310, Action #181 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1311, Action #182 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1312, Action #183 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1313, Action #184 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1314, Action #185 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1315, Action #186 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1316, Action #187 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1317, Action #188 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1318, Action #189 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1319, Action #190 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1320, Action #191 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1321, Action #192 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1322, Action #193 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1323, Action #194 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1324, Action #195 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1325, Action #196 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1326, Action #197 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1327, Action #198 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1328, Action #199 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1329, Action #200 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1330, Action #201 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1331, Action #202 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1332, Action #203 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1332, Action #204 ---
+  Push "_level0:count"
+  Push "_level0:count"
+  GetVariable
+  Push "1"
+  Add
+  SetVariable
+  Push "_level0:count"
+  GetVariable
+  Push "3"
+  Less
+  Not
+  If 6
+  GotoFrame 1153
+  Play
+
+--- Frame 1333, Action #205 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1333, Action #206 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1333, Action #207 ---
+  SetTarget "/badguy2"
+  GotoFrame 0
+
+--- Frame 1334, Action #208 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1335, Action #209 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1336, Action #210 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1337, Action #211 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1338, Action #212 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1339, Action #213 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1340, Action #214 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1341, Action #215 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1342, Action #216 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1343, Action #217 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1344, Action #218 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1345, Action #219 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1346, Action #220 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1347, Action #221 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1348, Action #222 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1349, Action #223 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1350, Action #224 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1351, Action #225 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1352, Action #226 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1353, Action #227 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1354, Action #228 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1355, Action #229 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1356, Action #230 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1357, Action #231 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1358, Action #232 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1359, Action #233 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1360, Action #234 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1361, Action #235 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1362, Action #236 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1363, Action #237 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1364, Action #238 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1365, Action #239 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1366, Action #240 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1367, Action #241 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1368, Action #242 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1369, Action #243 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1370, Action #244 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1371, Action #245 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1372, Action #246 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1373, Action #247 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1374, Action #248 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1375, Action #249 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1376, Action #250 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1377, Action #251 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1378, Action #252 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1379, Action #253 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1380, Action #254 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1381, Action #255 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1382, Action #256 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1383, Action #257 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1384, Action #258 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1385, Action #259 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1386, Action #260 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1387, Action #261 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1388, Action #262 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1389, Action #263 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1390, Action #264 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1391, Action #265 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1392, Action #266 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1393, Action #267 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1394, Action #268 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1395, Action #269 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1396, Action #270 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1397, Action #271 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1398, Action #272 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1399, Action #273 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1400, Action #274 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1401, Action #275 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1402, Action #276 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1403, Action #277 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1403, Action #278 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1404, Action #279 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1405, Action #280 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1406, Action #281 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1407, Action #282 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1408, Action #283 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1409, Action #284 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1410, Action #285 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1411, Action #286 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1412, Action #287 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1413, Action #288 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1414, Action #289 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1415, Action #290 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1416, Action #291 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1417, Action #292 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1418, Action #293 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1419, Action #294 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1420, Action #295 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1421, Action #296 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1422, Action #297 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1423, Action #298 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1424, Action #299 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1425, Action #300 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1426, Action #301 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1427, Action #302 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1428, Action #303 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1429, Action #304 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1430, Action #305 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1431, Action #306 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1432, Action #307 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1433, Action #308 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1434, Action #309 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1435, Action #310 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1436, Action #311 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1437, Action #312 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1438, Action #313 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1439, Action #314 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1440, Action #315 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1441, Action #316 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1442, Action #317 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1443, Action #318 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1444, Action #319 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1444, Action #320 ---
+  SetTarget "/badguy2"
+  GotoFrame 0
+
+--- Frame 1445, Action #321 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1446, Action #322 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1447, Action #323 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1448, Action #324 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1449, Action #325 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1450, Action #326 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1451, Action #327 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1452, Action #328 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1453, Action #329 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1454, Action #330 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1455, Action #331 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1456, Action #332 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1457, Action #333 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1458, Action #334 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1459, Action #335 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1460, Action #336 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1461, Action #337 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1462, Action #338 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1463, Action #339 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1464, Action #340 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1465, Action #341 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1465, Action #342 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1466, Action #343 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1467, Action #344 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1468, Action #345 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1469, Action #346 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1470, Action #347 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1471, Action #348 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1472, Action #349 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1473, Action #350 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1474, Action #351 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1475, Action #352 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1476, Action #353 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1477, Action #354 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1478, Action #355 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1479, Action #356 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1480, Action #357 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1481, Action #358 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1482, Action #359 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1483, Action #360 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1484, Action #361 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1485, Action #362 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1486, Action #363 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1487, Action #364 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1488, Action #365 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1489, Action #366 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1490, Action #367 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1491, Action #368 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1492, Action #369 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1493, Action #370 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1494, Action #371 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1495, Action #372 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1496, Action #373 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1497, Action #374 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1498, Action #375 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1499, Action #376 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1500, Action #377 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1500, Action #378 ---
+  SetTarget "/badguy2"
+  GotoFrame 0
+
+--- Frame 1501, Action #379 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1502, Action #380 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1503, Action #381 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1504, Action #382 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1505, Action #383 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1506, Action #384 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1507, Action #385 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1508, Action #386 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1509, Action #387 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1510, Action #388 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1511, Action #389 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1512, Action #390 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1513, Action #391 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1513, Action #392 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1514, Action #393 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1515, Action #394 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1516, Action #395 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1517, Action #396 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1518, Action #397 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1519, Action #398 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1520, Action #399 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1521, Action #400 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1522, Action #401 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1523, Action #402 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1524, Action #403 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1525, Action #404 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1526, Action #405 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1527, Action #406 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1528, Action #407 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1529, Action #408 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1530, Action #409 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1531, Action #410 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1532, Action #411 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1533, Action #412 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1534, Action #413 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1535, Action #414 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1536, Action #415 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1537, Action #416 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1538, Action #417 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1539, Action #418 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1540, Action #419 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1541, Action #420 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1542, Action #421 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1543, Action #422 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1544, Action #423 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1545, Action #424 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1546, Action #425 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1547, Action #426 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1548, Action #427 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1549, Action #428 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1550, Action #429 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1551, Action #430 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1552, Action #431 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1553, Action #432 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1554, Action #433 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1555, Action #434 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1556, Action #435 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1557, Action #436 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1558, Action #437 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1559, Action #438 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1560, Action #439 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1561, Action #440 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1562, Action #441 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1563, Action #442 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1564, Action #443 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1565, Action #444 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1566, Action #445 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1567, Action #446 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1568, Action #447 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1569, Action #448 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1570, Action #449 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1571, Action #450 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1572, Action #451 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1573, Action #452 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1574, Action #453 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1575, Action #454 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1576, Action #455 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1577, Action #456 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1577, Action #457 ---
+  Push "_level0:count2"
+  Push "_level0:count2"
+  GetVariable
+  Push "1"
+  Add
+  SetVariable
+  Push "_level0:count2"
+  GetVariable
+  Push "2"
+  Less
+  Not
+  If 6
+  GotoFrame 1333
+  Play
+
+--- Frame 1578, Action #458 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1579, Action #459 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1580, Action #460 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1581, Action #461 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1582, Action #462 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1583, Action #463 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1584, Action #464 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1585, Action #465 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1586, Action #466 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1587, Action #467 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1587, Action #468 ---
+  Play
+
+--- Frame 1588, Action #469 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1589, Action #470 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1590, Action #471 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1591, Action #472 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1592, Action #473 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1593, Action #474 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1594, Action #475 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1595, Action #476 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1596, Action #477 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1597, Action #478 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1598, Action #479 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1599, Action #480 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1600, Action #481 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1601, Action #482 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1602, Action #483 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1603, Action #484 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1604, Action #485 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1605, Action #486 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1606, Action #487 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1607, Action #488 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1608, Action #489 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1609, Action #490 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1610, Action #491 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1611, Action #492 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1612, Action #493 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1613, Action #494 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1614, Action #495 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1615, Action #496 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1616, Action #497 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1617, Action #498 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1618, Action #499 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1619, Action #500 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1620, Action #501 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1621, Action #502 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1622, Action #503 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1623, Action #504 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1624, Action #505 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1625, Action #506 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1626, Action #507 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1627, Action #508 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1628, Action #509 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1628, Action #510 ---
+  SetTarget "/badfish1"
+  GotoFrame 0
+
+--- Frame 1629, Action #511 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1630, Action #512 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1631, Action #513 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1632, Action #514 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1633, Action #515 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1634, Action #516 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1635, Action #517 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1636, Action #518 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1637, Action #519 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1638, Action #520 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1639, Action #521 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1640, Action #522 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1641, Action #523 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1642, Action #524 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1643, Action #525 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1643, Action #526 ---
+  SetTarget "/badfish1"
+  GotoFrame 0
+
+--- Frame 1644, Action #527 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1645, Action #528 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1646, Action #529 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1647, Action #530 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1648, Action #531 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1649, Action #532 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1650, Action #533 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1651, Action #534 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1652, Action #535 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1653, Action #536 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1654, Action #537 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1655, Action #538 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1656, Action #539 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1657, Action #540 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1657, Action #541 ---
+  Push "_level0:count"
+  Push "_level0:count"
+  GetVariable
+  Push "1"
+  Add
+  SetVariable
+  Push "_level0:count"
+  GetVariable
+  Push "9"
+  Less
+  Not
+  If 6
+  GotoFrame 1628
+  Play
+
+--- Frame 1658, Action #542 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1658, Action #543 ---
+  SetTarget "/badfish1"
+  GotoFrame 0
+
+--- Frame 1659, Action #544 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1660, Action #545 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1660, Action #546 ---
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1661, Action #547 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1662, Action #548 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1663, Action #549 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1664, Action #550 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1665, Action #551 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1666, Action #552 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1667, Action #553 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1668, Action #554 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1669, Action #555 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1670, Action #556 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1671, Action #557 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1672, Action #558 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1673, Action #559 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1673, Action #560 ---
+  SetTarget "/badfish1"
+  GotoFrame 0
+
+--- Frame 1674, Action #561 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1675, Action #562 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1676, Action #563 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1677, Action #564 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1678, Action #565 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1679, Action #566 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1680, Action #567 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1681, Action #568 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1682, Action #569 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1683, Action #570 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1684, Action #571 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1685, Action #572 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1686, Action #573 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1687, Action #574 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1688, Action #575 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1688, Action #576 ---
+  SetTarget "/badfish1"
+  GotoFrame 0
+
+--- Frame 1689, Action #577 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1690, Action #578 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1690, Action #579 ---
+  Play
+  SetTarget "/badguy1"
+  GotoFrame 0
+
+--- Frame 1691, Action #580 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1692, Action #581 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1693, Action #582 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1694, Action #583 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1695, Action #584 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1696, Action #585 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1697, Action #586 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1698, Action #587 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1699, Action #588 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1700, Action #589 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1701, Action #590 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1702, Action #591 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1703, Action #592 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1703, Action #593 ---
+  SetTarget "/badfish1"
+  GotoFrame 0
+
+--- Frame 1704, Action #594 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1705, Action #595 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1706, Action #596 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1707, Action #597 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1708, Action #598 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1709, Action #599 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1710, Action #600 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1711, Action #601 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1712, Action #602 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1713, Action #603 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1714, Action #604 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1715, Action #605 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1716, Action #606 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1717, Action #607 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1717, Action #608 ---
+  Push "_level0:count"
+  Push "_level0:count"
+  GetVariable
+  Push "1"
+  Add
+  SetVariable
+  Push "_level0:count"
+  GetVariable
+  Push "14"
+  Less
+  Not
+  If 11
+  GotoFrame 1658
+  Play
+  Jump 1
+  StopSounds
+
+--- Frame 1718, Action #609 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1719, Action #610 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1720, Action #611 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1721, Action #612 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1722, Action #613 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1723, Action #614 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1724, Action #615 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1725, Action #616 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1726, Action #617 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1727, Action #618 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1728, Action #619 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1729, Action #620 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1730, Action #621 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1731, Action #622 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1732, Action #623 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1733, Action #624 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1734, Action #625 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1735, Action #626 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1736, Action #627 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1737, Action #628 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1738, Action #629 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1739, Action #630 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1740, Action #631 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1741, Action #632 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1742, Action #633 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1743, Action #634 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1744, Action #635 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1745, Action #636 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1746, Action #637 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1747, Action #638 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1748, Action #639 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1749, Action #640 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1750, Action #641 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1751, Action #642 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1752, Action #643 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1753, Action #644 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1754, Action #645 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1755, Action #646 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1756, Action #647 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1757, Action #648 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1758, Action #649 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1759, Action #650 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1760, Action #651 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1761, Action #652 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1762, Action #653 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1763, Action #654 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1764, Action #655 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1765, Action #656 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1766, Action #657 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1767, Action #658 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1768, Action #659 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1769, Action #660 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1770, Action #661 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1771, Action #662 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1772, Action #663 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1773, Action #664 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1774, Action #665 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1775, Action #666 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1776, Action #667 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1777, Action #668 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1778, Action #669 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1779, Action #670 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1780, Action #671 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1781, Action #672 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1782, Action #673 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1783, Action #674 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1784, Action #675 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1785, Action #676 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1786, Action #677 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1787, Action #678 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1788, Action #679 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1789, Action #680 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1790, Action #681 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1791, Action #682 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1792, Action #683 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1793, Action #684 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1794, Action #685 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1795, Action #686 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1796, Action #687 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1797, Action #688 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1798, Action #689 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1799, Action #690 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1800, Action #691 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1801, Action #692 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1802, Action #693 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1803, Action #694 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1804, Action #695 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1805, Action #696 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1806, Action #697 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1807, Action #698 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1808, Action #699 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1809, Action #700 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1810, Action #701 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1811, Action #702 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1812, Action #703 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1813, Action #704 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1814, Action #705 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1815, Action #706 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1816, Action #707 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1817, Action #708 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1818, Action #709 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1819, Action #710 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1820, Action #711 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1821, Action #712 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1822, Action #713 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1823, Action #714 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1824, Action #715 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1825, Action #716 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1826, Action #717 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1827, Action #718 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1828, Action #719 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1829, Action #720 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1830, Action #721 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1831, Action #722 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1832, Action #723 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1833, Action #724 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1834, Action #725 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1835, Action #726 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1836, Action #727 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1837, Action #728 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1838, Action #729 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1839, Action #730 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1840, Action #731 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1841, Action #732 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1842, Action #733 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1843, Action #734 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1844, Action #735 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1845, Action #736 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1846, Action #737 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1847, Action #738 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1848, Action #739 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1849, Action #740 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1850, Action #741 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1851, Action #742 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1852, Action #743 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1853, Action #744 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1854, Action #745 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1855, Action #746 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1856, Action #747 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1857, Action #748 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1858, Action #749 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1859, Action #750 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1860, Action #751 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1861, Action #752 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1862, Action #753 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1863, Action #754 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1864, Action #755 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1865, Action #756 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1866, Action #757 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1867, Action #758 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1868, Action #759 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1869, Action #760 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1870, Action #761 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1871, Action #762 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1872, Action #763 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1873, Action #764 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1874, Action #765 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1875, Action #766 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1876, Action #767 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1877, Action #768 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1878, Action #769 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1879, Action #770 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1880, Action #771 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1881, Action #772 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1882, Action #773 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1883, Action #774 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1884, Action #775 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1885, Action #776 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1886, Action #777 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1887, Action #778 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1888, Action #779 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1888, Action #780 ---
+  Push "0"
+  Push "1"
+  Push "Chicken"
+  StartDrag
+
+--- Frame 1889, Action #781 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1890, Action #782 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1891, Action #783 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1892, Action #784 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1893, Action #785 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1894, Action #786 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1895, Action #787 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1896, Action #788 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1897, Action #789 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1898, Action #790 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1899, Action #791 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1900, Action #792 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1901, Action #793 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1902, Action #794 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1903, Action #795 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1904, Action #796 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1905, Action #797 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1906, Action #798 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1907, Action #799 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1908, Action #800 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1909, Action #801 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1910, Action #802 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1911, Action #803 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1912, Action #804 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1913, Action #805 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1914, Action #806 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1915, Action #807 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1916, Action #808 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1917, Action #809 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1918, Action #810 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1919, Action #811 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1920, Action #812 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1921, Action #813 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1922, Action #814 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1923, Action #815 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1924, Action #816 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1925, Action #817 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1926, Action #818 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1927, Action #819 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1928, Action #820 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1929, Action #821 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1929, Action #822 ---
+  Play
+
+--- Frame 1930, Action #823 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1931, Action #824 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1932, Action #825 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1933, Action #826 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1934, Action #827 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1935, Action #828 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1936, Action #829 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1937, Action #830 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1938, Action #831 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1939, Action #832 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1940, Action #833 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1941, Action #834 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1942, Action #835 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1943, Action #836 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1944, Action #837 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1945, Action #838 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1946, Action #839 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1947, Action #840 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1948, Action #841 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1949, Action #842 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1950, Action #843 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1951, Action #844 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1952, Action #845 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1953, Action #846 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1954, Action #847 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1955, Action #848 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1956, Action #849 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1957, Action #850 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1958, Action #851 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1959, Action #852 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1960, Action #853 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1961, Action #854 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1962, Action #855 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1963, Action #856 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1964, Action #857 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1965, Action #858 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1966, Action #859 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1967, Action #860 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1968, Action #861 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1969, Action #862 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1970, Action #863 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1971, Action #864 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1972, Action #865 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1973, Action #866 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1974, Action #867 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1975, Action #868 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1976, Action #869 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1977, Action #870 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1978, Action #871 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1979, Action #872 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1980, Action #873 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1981, Action #874 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1982, Action #875 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1983, Action #876 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1984, Action #877 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1985, Action #878 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1986, Action #879 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1987, Action #880 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1988, Action #881 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1989, Action #882 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1990, Action #883 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1991, Action #884 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1992, Action #885 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1993, Action #886 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1994, Action #887 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1995, Action #888 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1996, Action #889 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1997, Action #890 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1998, Action #891 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 1999, Action #892 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2000, Action #893 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2001, Action #894 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2002, Action #895 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2003, Action #896 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2004, Action #897 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2005, Action #898 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2006, Action #899 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2007, Action #900 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2008, Action #901 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2009, Action #902 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2010, Action #903 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2011, Action #904 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2012, Action #905 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2013, Action #906 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2014, Action #907 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2015, Action #908 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2016, Action #909 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2017, Action #910 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2018, Action #911 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2019, Action #912 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2020, Action #913 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2021, Action #914 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2022, Action #915 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2023, Action #916 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2024, Action #917 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2025, Action #918 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2026, Action #919 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2027, Action #920 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2028, Action #921 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2029, Action #922 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2030, Action #923 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2031, Action #924 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2032, Action #925 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2033, Action #926 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2034, Action #927 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2035, Action #928 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2036, Action #929 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2037, Action #930 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2038, Action #931 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2039, Action #932 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2040, Action #933 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2041, Action #934 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2042, Action #935 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2043, Action #936 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2044, Action #937 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2045, Action #938 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2046, Action #939 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2047, Action #940 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2048, Action #941 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2049, Action #942 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2049, Action #943 ---
+  GotoFrame 1934
+  Play
+
+--- Frame 2050, Action #944 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2051, Action #945 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2052, Action #946 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2053, Action #947 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2054, Action #948 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2055, Action #949 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2056, Action #950 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2057, Action #951 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2058, Action #952 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2059, Action #953 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2060, Action #954 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2061, Action #955 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2062, Action #956 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2063, Action #957 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2064, Action #958 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2065, Action #959 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2066, Action #960 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2067, Action #961 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2068, Action #962 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2069, Action #963 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2070, Action #964 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2071, Action #965 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2072, Action #966 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2073, Action #967 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2074, Action #968 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2075, Action #969 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2076, Action #970 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2077, Action #971 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2078, Action #972 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2079, Action #973 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2080, Action #974 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2081, Action #975 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2082, Action #976 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2083, Action #977 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2084, Action #978 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2085, Action #979 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2086, Action #980 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2086, Action #981 ---
+  GotoFrame 2944
+  Play
+
+--- Frame 2087, Action #982 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2088, Action #983 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2089, Action #984 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2090, Action #985 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2091, Action #986 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2092, Action #987 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2093, Action #988 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2094, Action #989 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2095, Action #990 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2096, Action #991 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2097, Action #992 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2098, Action #993 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2099, Action #994 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2100, Action #995 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2101, Action #996 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2102, Action #997 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2103, Action #998 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2104, Action #999 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2105, Action #1000 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2106, Action #1001 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2107, Action #1002 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2108, Action #1003 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2109, Action #1004 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2110, Action #1005 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2111, Action #1006 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2112, Action #1007 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2113, Action #1008 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2114, Action #1009 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2115, Action #1010 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2116, Action #1011 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2117, Action #1012 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2118, Action #1013 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2119, Action #1014 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2120, Action #1015 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2121, Action #1016 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2122, Action #1017 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2123, Action #1018 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2124, Action #1019 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2125, Action #1020 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2126, Action #1021 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2127, Action #1022 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2128, Action #1023 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2129, Action #1024 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2130, Action #1025 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2131, Action #1026 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2132, Action #1027 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2133, Action #1028 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2134, Action #1029 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2135, Action #1030 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2136, Action #1031 ---
+  Push "_level0:dead"
+  GetVariable
+  Push "0"
+  Equals
+  Not
+  Not
+  If 5
+  GotoFrame 2147
+
+--- Frame 2147, Action #1032 ---
+  StopSounds
+  Play
+
+--- Frame 2177, Action #1033 ---
+  Stop
+
+--- Frame 2197, Action #1034 ---
+  GotoFrame 2050
+  Play
+
+--- Frame 2427, Action #1035 ---
+  StopSounds
+  Play
+
+--- Frame 2457, Action #1036 ---
+  Stop
+
+--- Frame 2944, Action #1037 ---
+  Push "game_title"
+  Push "THE CHICKENATOR TOP 50 WARRIORS"
+  SetVariable
+  Push "my_score"
+  Push "_level0:score"
+  GetVariable
+  SetVariable
+  Push "game_author"
+  Push "www.beastywhoopass.com"
+  SetVariable
+  Push "score_keeper"
+  Push "http://www.mbhs.edu/~cchoy/cgi-bin/score_keeper.cgi"
+  SetVariable
+  Stop
+
+--- Frame 2945, Action #1038 ---
+  StopSounds
+  Push ""
+  Push 16.0
+  Push "1"
+  SetProperty
+
+--- Frame 2946, Action #1039 ---
+  Push "9999"
+  Push "_level0:score"
+  GetVariable
+  Less
+  Not
+  If 11
+  GotoFrame 2949
+  Play
+  Jump 5
+  GotoFrame 2947
+
+--- Frame 2947, Action #1040 ---
+  Stop
+
+--- Frame 3373, Action #1041 ---
+  StopSounds
+  GotoFrame 3469
+  Play
+  Stop
+
+--- Frame 3469, Action #1042 ---
+  Play
+  Push ""
+  Push 16.0
+  Push "1"
+  SetProperty
+
+--- Frame 4063, Action #1043 ---
+  Stop

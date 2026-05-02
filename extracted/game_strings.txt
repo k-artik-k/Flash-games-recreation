@@ -1,0 +1,37 @@
+/:xDisplay
+/:yDisplay
+/Chicken
+/bosshealth
+/chicken
+/egg
+/egg2
+/egg3
+/health
+Chicken
+FSCommand:showmenu
+KeY8|5
+THE CHICKENATOR TOP 50 WARRIORS
+Times New Roman
+XDisplay
+_level0:count
+_level0:count2
+_level0:dead
+_level0:score
+_level0:xDisplay
+_level0:yDisplay
+bosshealth
+chicken
+dead
+eGGB
+egg2
+egg3
+game_author
+game_title
+health
+http://homepages.go.com/~djbones98/body.htm
+http://www.mbhs.edu/~cchoy/cgi-bin/score_keeper.cgi
+http://www.mbhs.edu/~cchoy/cgi-bin/score_keeper.cgi?game%5Ftitle=THE+CHICKENATOR+TOP+50+WARRIORS&game%5Fauthor=www%2Ebeastywhoopass%2Ecom&score%5Fkeeper=http%3A%2F%2Fwww%2Embhs%2Eedu%2F%7Ecchoy%2Fcgi%2Dbin%2Fscore%5Fkeeper%2Ecgi&return%5Fto%5Fflash=FALSE
+my_score
+score
+score_keeper
+yDisplay
